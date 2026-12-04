@@ -42,5 +42,11 @@
     <ClCompile Include="Vapor Training test.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="x64\Debug\Ceaus_Io.a7093d7c.tlog\Instrcutor-Curs-test2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Instructor-curs-test2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
